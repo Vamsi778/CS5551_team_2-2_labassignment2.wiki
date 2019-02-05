@@ -7,7 +7,9 @@
 ## 2)Goutham Gandreddi : Class ID -11
 
 ***
-1. Created a Single Page Weather Application using using Angular 6,Bootstrap,HTML,CSS.Where we provided the **'User'** two text-boxes; one for entering **"City Name"** & another for entering the **"State Name"** . We have also provided a **"Search button"** , so that if the user clicks it, the weather forecast is displayed.
+
+### Weather Application
+1. Created a Single Page Weather Application using using Angular-6,Bootstrap,HTML,CSS.Where we provided the **'User'** two text-boxes; one for entering **"City Name"** & another for entering the **"State Name"** . We have also provided a **"Search button"** , so that if the user clicks it, the weather forecast is displayed.
 
 #IMG 1
 
@@ -24,3 +26,12 @@
 
 #IMG 3
 
+
+***
+
+### Validations for negative scenarios : 
+ We have also provided certain cases where, if the user enters unusual data, 
+
+* " No Cities match your search query ", is displayed, if there are no such cities & state.
+
+* "We could observe a mismatch in city & state , kindly verify if the State has corresponding city or not", is displayed , if the entered city is not in the requested state.
