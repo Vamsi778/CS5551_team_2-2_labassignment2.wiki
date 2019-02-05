@@ -39,3 +39,19 @@
 * If the entered city is not in the requested state"We could observe a mismatch in city & state , kindly verify if the State has corresponding city or not", is displayed .
 
 ![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%207.56.36%20PM.png)
+
+
+***
+
+### Code Snippets from **src** 
+
+* Below is the snippet of `**app.component.ts**` file. 
+The user entered data is taken and a **URL* is generated in - App Component-  and sent to a " service class " in order to make a HTTP GET request to the **"wunderground API"**.
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.21%20PM.png)
+
+
+* Below is the snippet of the main service file **weather.service.ts** , which will make a request to the Wunderground API with a **GET request**  and return the JSON object and pass it back to the AppComponent.
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.29%20PM.png)
+
+*This is the screenshot of the **app.component.html** .
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.48%20PM.png]
