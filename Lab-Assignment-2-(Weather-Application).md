@@ -2,11 +2,14 @@
 ***
 
 # Submitted By 
-## 1)Vamsi Draksharam : Class ID -9
+## 1)Vamsi Draksharam : Class ID -9 
 
 ## 2)Goutham Gandreddi : Class ID -11
 
 ***
+### Contribution 
+* Vamsi Draksharam - Created the AppComponent and the Weather Service and made the GET request to Weather API.
+* Goutham Gandreddi - Extracting all the necessary hourly weather data returned from the JSON object and creating and displaying the view .
 
 ### Weather Application
 1. Created a Single Page Weather Application using using Angular-6,Bootstrap,HTML,CSS.Where we provided the **'User'** two text-boxes; one for entering **"City Name"** & another for entering the **"State Name"** . We have also provided a **"Search button"** , so that if the user clicks it, the weather forecast is displayed.
