@@ -53,5 +53,5 @@ The user entered data is taken and a **URL* is generated in - App Component-  an
 * Below is the snippet of the main service file **weather.service.ts** , which will make a request to the Wunderground API with a **GET request**  and return the JSON object and pass it back to the AppComponent.
 ![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.29%20PM.png)
 
-*This is the screenshot of the **app.component.html** .
+* This is the screenshot of the **app.component.html** .
 ![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.48%20PM.png)
