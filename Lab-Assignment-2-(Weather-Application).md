@@ -11,7 +11,7 @@
 ### Weather Application
 1. Created a Single Page Weather Application using using Angular-6,Bootstrap,HTML,CSS.Where we provided the **'User'** two text-boxes; one for entering **"City Name"** & another for entering the **"State Name"** . We have also provided a **"Search button"** , so that if the user clicks it, the weather forecast is displayed.
 
-#IMG 1
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/IMG%201.png)
 
 2.The User can enter the desired City & State name and click on the search button to get the weather forecast like;Location ,temperature in both (F/C) ,Wind speed , wind direction and humidity.
 
@@ -20,11 +20,11 @@
 
 *Below is the screenshot for the above URL with Miami city
 
-#IMG 2
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/IMG%202.png)
 
 3.We have also gathered the Hourly weather information in the city user requested and generated a table with the below columns. **(Hour - Weekday - Condition - Temperature - Feels Like - Wind Speed - Direction - Wind direction - Degrees - Humidity)**
 
-#IMG 3
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/IMG%203.png)
 
 
 ***
@@ -32,6 +32,10 @@
 ### Validations for negative scenarios : 
  We have also provided certain cases where, if the user enters unusual data, 
 
-* " No Cities match your search query ", is displayed, if there are no such cities & state.
+* If there are no such cities & state" No Cities match your search query ", is displayed.
 
-* "We could observe a mismatch in city & state , kindly verify if the State has corresponding city or not", is displayed , if the entered city is not in the requested state.
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%207.57.25%20PM.png)
+
+* If the entered city is not in the requested state"We could observe a mismatch in city & state , kindly verify if the State has corresponding city or not", is displayed .
+
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%207.56.36%20PM.png)
