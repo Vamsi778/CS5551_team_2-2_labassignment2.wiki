@@ -54,4 +54,4 @@ The user entered data is taken and a **URL* is generated in - App Component-  an
 ![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.29%20PM.png)
 
 *This is the screenshot of the **app.component.html** .
-![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.48%20PM.png]
+![](https://github.com/Vamsi778/CS5551_team_2-2_labassignment2/blob/master/Screenshots/Screen%20Shot%202019-02-04%20at%208.20.48%20PM.png)
